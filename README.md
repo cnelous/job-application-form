@@ -10,7 +10,7 @@ A clean and responsive Job Application Form built with HTML and CSS.
 - Modern and clean UI
 
 ## Live Demo
-*(Add your live demo link here once deployed)*
+(https://cnelous.github.io/job-application-form/)
 
 ## Technologies Used
 - HTML5
