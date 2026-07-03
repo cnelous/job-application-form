@@ -1,0 +1,142 @@
+body{
+  margin: 60px;
+  border-radius: 10px;
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+.container{
+  font-family: sans-serif;
+  max-width: 600px;
+  font-size: 1;
+  margin: 0 auto;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border-radius: 8px;
+}
+
+
+h1{
+  text-align: center;
+}
+
+label{
+  display:block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: row;     
+  gap: 3px;               
+  align-items: center;
+  border: 2px solid #dad2d2;
+  border-radius: 8px;
+  padding: 4px;
+  margin: 20px 0;
+}
+
+.radio-group label{
+  font-weight: normal;
+  display: flex ;
+  align-items: center ;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+
+
+input, select, textarea{
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+textarea{
+  height: 100px;
+}
+
+input:focus,
+textarea:focus {
+  border-color: black;
+  outline: none;
+  border-radius: 3px;
+}
+
+input:invalid, 
+select:invalid,
+textarea:invalid{
+  border: 2px solid lightcoral;
+
+}
+
+input:valid,
+select:valid,
+textarea:valid{
+  border:2px solid green;
+}
+
+
+
+.radio-group input[type="radio"]{
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid gray;
+  border-radius: 50%;
+  vertical-align: middle;
+  cursor: pointer;
+
+}
+
+
+.radio-group input[type="radio"]:checked{
+  border: 2px solid green;
+  background-color: green;
+}
+
+.radio-group input[type="radio"]:checked{
+  border: 2px solid green;
+  background-color: green;
+}
+
+
+.radio-group label:has(input[type="radio"]:checked){
+  color: green;           
+  font-weight: bold;    
+
+}
+
+
+
+button{
+  border: none;
+  outline: none;
+  font-size: large;
+  display:block;
+  width: 100%;
+  height: 40px;
+  border-color: green;
+  background-color: green;
+  color: white;
+  border-radius: 4px;
+}
+
+button:hover{
+  background-color: black;
+  color:white;
+  cursor:pointer;
+}
+
+input::placeholder, textarea::placeholder{
+  color:black;
+  opacity: 0.5;
+}
+
+
+
+
